@@ -1,0 +1,19 @@
+# Entorno virtual y Python
+venv/
+__pycache__/
+*.py[cod]
+
+# Pesos y carpetas pesadas de YOLOv8
+runs/
+*.pt
+*.onnx
+
+# Imágenes temporales de prueba
+pieza_recortada_*.jpg
+resultado_deteccion.jpg
+pick_point_resultado.jpg
+deteccion_robusta.jpg
+
+# Archivos de configuración de IDE
+.vscode/
+.idea/
