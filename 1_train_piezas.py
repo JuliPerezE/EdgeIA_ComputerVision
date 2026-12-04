@@ -9,7 +9,7 @@ results = model.train(
     data="workpiece-detection-1/data.yaml",  # Ruta al data.yaml generado con Roboflow
     epochs=50,                               # 50 épocas
     imgsz=640,                               # Resolución de 640 nativa de YOLO
-    name="modelo_workpiece"                  # Carpeta donde se guardará la IA
+    name="modelo_workpiece-2"                  # Carpeta donde se guardará la IA
 )
 
 print("\n ¡Entrenamiento completado!")
